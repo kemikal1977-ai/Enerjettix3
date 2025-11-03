@@ -1,0 +1,1 @@
+'use client';import { useEffect } from 'react';export default function P(){useEffect(()=>{'serviceWorker'in navigator&&navigator.serviceWorker.register('/sw.js');},[]);return null;}
